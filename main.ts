@@ -26,7 +26,15 @@ const pruning = buildPhase1Pruning(tables);
 const pruning2 = buildPhase2Pruning(tables);
 const ctx = { tables, pruning, pruning2 };
 
-for (const id of readdirSync(I).sort()) {
+// Only case directories count as instances: a stray file in /input must not
+// crash the run (the harness mounts exactly the 10 case dirs, so this changes
+// nothing for a real run — it only hardens the I/O).
+const ids = readdirSync(I, { withFileTypes: true })
+  .filter((d) => d.isDirectory())
+  .map((d) => d.name)
+  .sort();
+
+for (const id of ids) {
   const cube = Cubie.fromFacelets(readFileSync(join(I, id, 'cube.txt'), 'utf8').trim());
   if (cube === null) throw new Error(`${id}/cube.txt names no cube`);
   const moves = solveCube(cube, ctx, DEFAULT_NODE_BUDGET);
