@@ -1,5 +1,11 @@
 # Rubik's Cube Solver — make.fun run 20261206
 
+[![make.fun · rubiks-cube-solver-01-run-20261206](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/xfreehome/rubiks-cube-solver-01/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/xfreehome/rubiks-cube-solver-01/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261206)
+
+[make.fun bounty: Rubik's Cube Solver 20261206](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+
 A Kociemba two-phase Rubik's Cube solver in dependency-free TypeScript
 (Node 22, erasable syntax only). Reads 10 `cube.txt` files (54 facelets,
 Kociemba order U,R,F,D,L,B) and writes a solving move sequence for each.
